@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Seed Bin Fill Widget</title>
+	<!-- use Inter font from Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+	<main class="page">
+		<h1 class="page-title">Seed bin fill widget</h1>
+		<p class="page-intro">Four states: low, mid, near full, and no recent data.</p>
+
+		<div class="widget-row">
+
+			<!-- ok state with label on empty background -->
+			<figure class="widget-card">
+				<div class="bin show-threshold" data-fill="18" data-name="Bin A" role="meter" aria-valuemin="0"
+					aria-valuemax="100" aria-label="Bin A fill level">
+					<div class="bin-lid" aria-hidden="true"></div>
+					<div class="bin-roof" aria-hidden="true"></div>
+					<div class="bin-body">
+						<div class="bin-fill"></div>
+						<span class="bin-label">18%</span>
+					</div>
+				</div>
+				<figcaption class="widget-caption">Bin A, 18% full</figcaption>
+			</figure>
+
+			<!-- ok state with label on fill -->
+			<figure class="widget-card">
+				<div class="bin show-threshold" data-fill="68" data-name="Bin D" id="bin-d" role="meter"
+					aria-valuemin="0" aria-valuemax="100" aria-label="Bin D fill level">
+					<div class="bin-lid" aria-hidden="true"></div>
+					<div class="bin-roof" aria-hidden="true"></div>
+					<div class="bin-body">
+						<div class="bin-fill"></div>
+						<span class="bin-label">68%</span>
+					</div>
+				</div>
+				<figcaption class="widget-caption">Bin D, 68% full</figcaption>
+			</figure>
+
+			<!-- watch state -->
+			<figure class="widget-card">
+				<div class="bin show-threshold" data-fill="94" data-name="Bin B" role="meter" aria-valuemin="0"
+					aria-valuemax="100" aria-label="Bin B fill level, near full">
+					<div class="bin-lid" aria-hidden="true"></div>
+					<div class="bin-roof" aria-hidden="true"></div>
+					<div class="bin-body">
+						<div class="bin-fill"></div>
+						<span class="bin-label">94%</span>
+					</div>
+				</div>
+				<figcaption class="widget-caption">Bin B, 94% full</figcaption>
+			</figure>
+
+			<!-- stale state -->
+			<figure class="widget-card">
+				<div class="bin is-stale" role="img" aria-label="Bin C, no recent sensor data">
+					<div class="bin-lid" aria-hidden="true"></div>
+					<div class="bin-roof" aria-hidden="true"></div>
+					<div class="bin-body">
+						<span class="bin-label bin-label--stale">NO<br />DATA</span>
+					</div>
+				</div>
+				<figcaption class="widget-caption">Bin C, no recent data</figcaption>
+			</figure>
+
+		</div>
+
+		<div class="demo">
+			<label class="demo-label" for="fill-demo">Try it: Bin D fill level</label>
+			<input class="demo-slider" id="fill-demo" type="range" min="0" max="100" value="68" />
+			<output class="demo-value" for="fill-demo">68%</output>
+		</div>
+	</main>
+	<script src="script.js"></script>
+</body>
+
+</html>
