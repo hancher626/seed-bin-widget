@@ -164,7 +164,7 @@ body {
     bottom: calc(var(--fill) * 1% + 8px);
     text-align: center;
     font-size: 18px;
-    font-weight: 500;
+    font-weight: 700;
     line-height: 22px;
     color: var(--text-primary);
     transition: transform var(--motion-fade) ease,
@@ -226,7 +226,7 @@ body {
     bottom: 12px;
     left: 10px;
     text-align: left;
-    font-weight: 400;
+    font-weight: 700;
     line-height: 1.15;
     color: var(--stale-text);
 }
