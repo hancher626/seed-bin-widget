@@ -29,7 +29,7 @@
     --bin-outline: #8f7356;
 
     /* Bin dimensions */
-    --bin-width: 92px;
+    --bin-width: 102px;
     --bin-body-height: 112px;
     --bin-radius: 6px;
 
@@ -226,7 +226,7 @@ body {
     bottom: 12px;
     left: 10px;
     text-align: left;
-    font-weight: 700;
+    font-weight: 400;
     line-height: 1.15;
     color: var(--stale-text);
 }
